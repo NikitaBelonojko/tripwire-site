@@ -149,3 +149,5 @@ html,body{ overflow-x:clip; }
   .brand{ gap:8px; font-size:17px; }
   .phone{ flex-basis:min(250px,82vw); }
 }
+@media (max-width:480px){ nav.links a{ font-size:13px; padding:0 5px; } }
+@media (max-width:389px){ .brand small{ display:none; } }
