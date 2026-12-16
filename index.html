@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,12 +24,39 @@
     <h1>Small-stock news, flagged before the price catches up.</h1>
     <p class="lede">Tripwire reads the niche sources big outlets skip, like clinical trial updates and small-company filings. When a story may move a small stock, it sends a long or short alert with the reason, what could go wrong and how the story spread.</p>
     <div class="btns">
-      <a class="btn solid" href="mailto:tripwirebynemotech@gmail.com?subject=Tripwire%20early%20access">Join early access</a>
+      <a class="btn solid" href="#early-access">Get early access</a>
       <a class="btn ghost" href="#pricing">See the plans</a>
     </div>
     <p class="notice"><strong>Research, not investment advice.</strong> Every alert is Tripwire's read of a public story, sent the same way to everyone. Tripwire doesn't trade the alerts it sends, doesn't manage money and never promises returns.</p>
   </div>
 </div>
+
+<section id="early-access" class="join"><div class="wrap">
+  <h2>Get early access</h2>
+  <p class="sub">Join the list and we'll send you an invite before Tripwire opens on iPhone in January.</p>
+  <form id="waitlist" class="wl" action="https://formsubmit.co/tripwirebynemotech@gmail.com" method="POST">
+    <label for="wl-email">Email</label>
+    <input id="wl-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required placeholder="you@example.com">
+    <label for="wl-name">Name <span class="opt">(optional)</span></label>
+    <input id="wl-name" name="name" type="text" autocomplete="name" placeholder="Your name">
+    <label for="wl-plan">Plan you're interested in <span class="opt">(optional)</span></label>
+    <select id="wl-plan" name="plan">
+      <option value="Not sure yet">Not sure yet</option>
+      <option value="Free">Free</option>
+      <option value="Basic">Basic</option>
+      <option value="Pro">Pro</option>
+      <option value="Insider">Insider</option>
+    </select>
+    <input type="hidden" name="_subject" value="New Tripwire early-access signup">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" value="https://tripwirebynemo.com/?joined=1#early-access">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn solid" type="submit">Get early access</button>
+    <p class="fine">We'll only email you about Tripwire's launch. Unsubscribe anytime. See our <a href="privacy.html">privacy policy</a>.</p>
+    <div id="wl-status" class="wl-status" role="status" aria-live="polite"></div>
+  </form>
+</div></section>
 
 <section id="preview"><div class="wrap">
   <h2>A first look</h2>
@@ -127,7 +154,7 @@
         <li>Short summary</li>
         <li>Public record and scoreboard</li>
       </ul>
-      <div class="after"><a class="btn ghost" href="mailto:tripwirebynemotech@gmail.com?subject=Tripwire%20early%20access">Join early access</a></div>
+      <div class="after"><a class="btn ghost" href="#early-access" data-plan="Free">Join early access</a></div>
     </div>
     <div class="plan">
       <div class="name">Basic <span class="soon">Jan 2027</span></div>
@@ -140,7 +167,7 @@
         <li>Short summary with the lead source</li>
         <li>Public record and scoreboard</li>
       </ul>
-      <div class="after"><a class="btn ghost" href="mailto:tripwirebynemotech@gmail.com?subject=Tripwire%20Basic%20early%20access">Join early access</a></div>
+      <div class="after"><a class="btn ghost" href="#early-access" data-plan="Basic">Join early access</a></div>
     </div>
     <div class="plan hl">
       <div class="name">Pro <span class="soon">Jan 2027</span></div>
@@ -153,7 +180,7 @@
         <li>Wiretap, the in-app AI</li>
         <li>Watch up to 10 stocks, court cases or people</li>
       </ul>
-      <div class="after"><a class="btn solid" href="mailto:tripwirebynemotech@gmail.com?subject=Tripwire%20Pro%20early%20access">Join early access</a></div>
+      <div class="after"><a class="btn solid" href="#early-access" data-plan="Pro">Join early access</a></div>
     </div>
     <div class="plan">
       <div class="name">Insider <span class="soon">Jan 2027</span></div>
@@ -166,7 +193,7 @@
         <li>More alerts, including weaker early signals</li>
         <li>Watch up to 50 stocks, court cases or people</li>
       </ul>
-      <div class="after"><a class="btn ghost" href="mailto:tripwirebynemotech@gmail.com?subject=Tripwire%20Insider%20early%20access">Join early access</a></div>
+      <div class="after"><a class="btn ghost" href="#early-access" data-plan="Insider">Join early access</a></div>
     </div>
   </div>
   <p class="notice">When plans go on sale, you'll be charged when you subscribe and then monthly on the same date, until you cancel. Prices in USD; taxes may apply. You must be 18 or older. Faster alerts do not mean better results. See <a href="refunds.html">refunds and cancellation</a>.</p>
@@ -174,7 +201,7 @@
 
 <section id="faq"><div class="wrap faq">
   <h2>Questions</h2>
-  <details><summary>When can I use Tripwire?</summary><p>Tripwire is planned to launch on iPhone in mid-January 2027. Dates can change. Join early access by email and we'll tell you when it opens.</p></details>
+  <details><summary>When can I use Tripwire?</summary><p>Tripwire is planned to launch on iPhone in mid-January 2027. Dates can change. Join the <a href="#early-access">early access list</a> and we'll send you an invite before it opens.</p></details>
   <details><summary>Is this financial advice?</summary><p>No. Tripwire is research and information. It sends the same general, impersonal alerts to everyone, never tailored to you. A long or short alert is Tripwire's read of where a public story may push a price, not a recommendation that you buy, sell or hold anything. Make your own decisions and talk to a licensed professional before you invest.</p></details>
   <details><summary>Will Tripwire trade for me or hold my money?</summary><p>No. Tripwire doesn't place trades for you, doesn't hold or manage money, and doesn't trade the alerts it sends.</p></details>
   <details><summary>What is Wiretap?</summary><p>Wiretap is the AI inside the app. Ask it about any alert, or press and hold anything in the app, to get the reasoning behind a call in plain English. It can be wrong, and it isn't investment advice.</p></details>
@@ -202,5 +229,39 @@
   <p><strong>Not financial advice.</strong> Tripwire is an information service. It is not a broker, dealer or investment adviser, it does not manage money or place trades, and nothing it shows is a recommendation to buy, sell or hold any security. Tripwire is in development and not yet available; features and prices may change before launch. Results on the record are hypothetical. Past results, real or hypothetical, do not predict future results.</p>
   <p>&copy; 2026 Point Nemo Technologies. Tripwire is a product of Point Nemo Technologies ("Nemo Tech").</p>
 </div></footer>
+<script>
+(function(){
+  var f=document.getElementById('waitlist'); if(!f) return;
+  var st=document.getElementById('wl-status'), btn=f.querySelector('button[type=submit]');
+  var MAIL='tripwirebynemotech@gmail.com';
+  document.querySelectorAll('a[data-plan]').forEach(function(a){
+    a.addEventListener('click',function(){ var s=document.getElementById('wl-plan'); if(s) s.value=a.getAttribute('data-plan'); });
+  });
+  if(/[?&]joined=1/.test(location.search)) show('ok',"You're on the list. We'll email you before launch.");
+  function show(kind,msg,mailto){
+    st.className='wl-status '+kind; st.textContent=msg;
+    if(mailto){ var a=document.createElement('a'); a.className='btn ghost'; a.href=mailto; a.textContent='Send it by email instead'; st.appendChild(document.createElement('br')); st.appendChild(a); }
+  }
+  function mailtoLink(){
+    var b='Please add me to the Tripwire early access list.\n\nEmail: '+f.email.value+'\nName: '+f.name.value+'\nPlan: '+f.plan.value;
+    return 'mailto:'+MAIL+'?subject='+encodeURIComponent('Tripwire early access')+'&body='+encodeURIComponent(b);
+  }
+  f.addEventListener('submit',function(e){
+    if(!window.fetch) return;
+    e.preventDefault();
+    if(f._honey.value){ show('ok',"You're on the list."); return; }
+    btn.disabled=true; show('wait','Adding you to the list...');
+    fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({email:f.email.value,name:f.name.value,plan:f.plan.value,_subject:'New Tripwire early-access signup',_template:'table',_captcha:'false'})})
+    .then(function(r){return r.json();})
+    .then(function(d){
+      if(d && (d.success===true||d.success==='true')){ f.reset(); show('ok',"You're on the list. We'll email you before launch."); }
+      else throw new Error('not ok');
+    })
+    .catch(function(){ show('err',"We couldn't add you just now. Tap below to send your signup by email, and we'll add you by hand.",mailtoLink()); })
+    .then(function(){ btn.disabled=false; });
+  });
+})();
+</script>
 </body>
 </html>

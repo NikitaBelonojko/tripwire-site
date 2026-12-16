@@ -151,3 +151,21 @@ html,body{ overflow-x:clip; }
 }
 @media (max-width:480px){ nav.links a{ font-size:13px; padding:0 5px; } }
 @media (max-width:389px){ .brand small{ display:none; } }
+
+/* early-access signup */
+.join{ background:var(--fill); }
+.wl{ display:grid; gap:6px; max-width:440px; }
+.wl label{ font-size:14px; font-weight:600; margin-top:8px; }
+.wl .opt{ font-weight:400; color:var(--mute); }
+.wl input,.wl select{ width:100%; min-width:0; min-height:48px; padding:0 14px; font:inherit; font-size:16px; color:var(--ink); background:var(--bg); border:1px solid color-mix(in srgb,var(--ink) 18%,var(--bg)); border-radius:12px; -webkit-appearance:none; appearance:none; }
+.wl select{ background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%); background-position:calc(100% - 20px) 21px,calc(100% - 15px) 21px; background-size:5px 5px; background-repeat:no-repeat; padding-right:36px; }
+.wl input:focus,.wl select:focus{ outline:2px solid var(--ink); outline-offset:1px; }
+.wl .btn{ margin-top:14px; width:100%; font-size:16px; cursor:pointer; }
+.wl .btn:disabled{ opacity:.6; }
+.wl .fine{ font-size:13px; color:var(--mute); margin:6px 0 0; }
+.wl .hp{ position:absolute; left:-9999px; width:1px; height:1px; opacity:0; }
+.wl-status{ font-size:15px; margin-top:4px; }
+.wl-status:empty{ display:none; }
+.wl-status.ok{ color:var(--green); font-weight:600; }
+.wl-status.err{ color:var(--ink); }
+.wl-status .btn{ margin-top:10px; width:100%; }
