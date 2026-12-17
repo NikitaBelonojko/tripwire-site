@@ -240,26 +240,35 @@
   if(/[?&]joined=1/.test(location.search)) show('ok',"You're on the list. We'll email you before launch.");
   function show(kind,msg,mailto){
     st.className='wl-status '+kind; st.textContent=msg;
-    if(mailto){ var a=document.createElement('a'); a.className='btn ghost'; a.href=mailto; a.textContent='Send it by email instead'; st.appendChild(document.createElement('br')); st.appendChild(a); }
+    if(mailto){ var a=document.createElement('a'); a.className='btn ghost'; a.href=mailto; a.textContent='Open the email'; st.appendChild(document.createElement('br')); st.appendChild(a); }
   }
   function mailtoLink(){
     var b='Please add me to the Tripwire early access list.\n\nEmail: '+f.email.value+'\nName: '+f.name.value+'\nPlan: '+f.plan.value;
     return 'mailto:'+MAIL+'?subject='+encodeURIComponent('Tripwire early access')+'&body='+encodeURIComponent(b);
   }
+  var done=false;
+  function fallback(){
+    if(done) return; done=true; btn.disabled=false;
+    var m=mailtoLink();
+    show('err',"Almost done. Your email app should open with your signup filled in. Tap Send there to join the list.",m);
+    try{ window.location.href=m; }catch(_){}
+  }
   f.addEventListener('submit',function(e){
     if(!window.fetch) return;
     e.preventDefault();
     if(f._honey.value){ show('ok',"You're on the list."); return; }
-    btn.disabled=true; show('wait','Adding you to the list...');
-    fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    done=false; btn.disabled=true; show('wait','Adding you to the list...');
+    var ctl=window.AbortController?new AbortController():null;
+    var timer=setTimeout(function(){ if(ctl) ctl.abort(); fallback(); },8000);
+    fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',signal:ctl?ctl.signal:undefined,headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify({email:f.email.value,name:f.name.value,plan:f.plan.value,_subject:'New Tripwire early-access signup',_template:'table',_captcha:'false'})})
     .then(function(r){return r.json();})
     .then(function(d){
-      if(d && (d.success===true||d.success==='true')){ f.reset(); show('ok',"You're on the list. We'll email you before launch."); }
+      if(done) return;
+      if(d && (d.success===true||d.success==='true')){ clearTimeout(timer); done=true; btn.disabled=false; f.reset(); show('ok',"You're on the list. We'll email you before launch."); }
       else throw new Error('not ok');
     })
-    .catch(function(){ show('err',"We couldn't add you just now. Tap below to send your signup by email, and we'll add you by hand.",mailtoLink()); })
-    .then(function(){ btn.disabled=false; });
+    .catch(function(){ clearTimeout(timer); fallback(); });
   });
 })();
 </script>
