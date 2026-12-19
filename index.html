@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Tripwire by Nemo Tech: early alerts on small stocks, with the reason behind each one</title>
-<meta name="description" content="Tripwire is an iPhone app that reads niche sources, like clinical trial updates and small-company filings, and sends long or short alerts on small stocks with the reason, the risks and a public record. Research, not investment advice. Launching January 2027.">
+<title>Tripwire by Nemo: a niche-news data feed for funds, scored and timestamped</title>
+<meta name="description" content="Tripwire is a news data feed for boutique funds and family offices: niche sources, stories grouped into one signal per event, a score for whether each event will matter, and timestamps that show lead time. Free public scoreboard planned for January 2027. Not investment advice.">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.png">
@@ -15,218 +15,185 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html"><img class="logo" src="logo.png" alt="" width="34" height="27">Tripwire <small>by Nemo Tech</small></a>
-  <nav class="links" aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#pricing">Pricing</a><a href="index.html#contact">Contact</a></nav>
+  <nav class="links" aria-label="Main"><a href="index.html#how">How</a><a href="index.html#pilot">Pilots</a><a href="index.html#contact">Contact</a></nav>
 </div></header>
 <main id="main">
 <div class="wrap">
   <div class="hero">
-    <span class="soon"><span class="dot"></span>Launching mid-January 2027 on iPhone</span>
-    <h1>Small-stock news, flagged before the price catches up.</h1>
-    <p class="lede">Tripwire reads the niche sources big outlets skip, like clinical trial updates and small-company filings. When a story may move a small stock, it sends a long or short alert with the reason, what could go wrong and how the story spread.</p>
+    <span class="soon"><span class="dot"></span>Public scoreboard launching January 2027</span>
+    <h1>Market-moving stories from the sources others skip, scored and timestamped.</h1>
+    <p class="lede">Tripwire is a news data feed for boutique funds and family offices. It reads niche news and social sources, groups every story about the same event into one signal, and scores whether that event is likely to matter for the stock. Every story carries the exact time we saw it, so the lead time can be checked.</p>
     <div class="btns">
-      <a class="btn solid" href="#early-access">Get early access</a>
-      <a class="btn ghost" href="#pricing">See the plans</a>
+      <a class="btn solid" href="#pilot">Ask about a fund pilot</a>
+      <a class="btn ghost" href="#early-access">Follow the scoreboard</a>
     </div>
-    <p class="notice"><strong>Research, not investment advice.</strong> Every alert is Tripwire's read of a public story, sent the same way to everyone. Tripwire doesn't trade the alerts it sends, doesn't manage money and never promises returns.</p>
+    <p class="notice"><strong>Data and research, not investment advice.</strong> Tripwire scores public stories. It doesn't tell anyone to buy or sell, doesn't manage money, doesn't trade on its own signals and never promises returns.</p>
   </div>
 </div>
 
-<section id="early-access" class="join"><div class="wrap">
-  <h2>Get early access</h2>
-  <p class="sub">Join the list and we'll send you an invite before Tripwire opens on iPhone in January.</p>
-  <form id="waitlist" class="wl" action="https://formsubmit.co/tripwirebynemotech@gmail.com" method="POST">
-    <label for="wl-email">Email</label>
-    <input id="wl-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required placeholder="you@example.com">
-    <label for="wl-name">Name <span class="opt">(optional)</span></label>
-    <input id="wl-name" name="name" type="text" autocomplete="name" placeholder="Your name">
-    <label for="wl-plan">Plan you're interested in <span class="opt">(optional)</span></label>
-    <select id="wl-plan" name="plan">
-      <option value="Not sure yet">Not sure yet</option>
-      <option value="Free">Free</option>
-      <option value="Basic">Basic</option>
-      <option value="Pro">Pro</option>
-      <option value="Insider">Insider</option>
-    </select>
-    <input type="hidden" name="_subject" value="New Tripwire early-access signup">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_next" value="https://tripwirebynemo.com/?joined=1#early-access">
-    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button class="btn solid" type="submit">Get early access</button>
-    <p class="fine">We'll only email you about Tripwire's launch. Unsubscribe anytime. See our <a href="privacy.html">privacy policy</a>.</p>
-    <div id="wl-status" class="wl-status" role="status" aria-live="polite"></div>
-  </form>
+<section id="how"><div class="wrap">
+  <h2>How the feed works</h2>
+  <p class="sub">In development. Fund pilots start in early 2027.</p>
+  <ol class="steps">
+    <li><b>Niche sources, timestamped</b><span>We read sources that larger data vendors tend to skip, like trial registries, small-company filings, court records, trade press and social posts. Each story is stamped with the moment we first saw it, and the log can't be edited afterward.</span></li>
+    <li><b>One event, one signal</b><span>Duplicates and follow-ups about the same event and ticker are grouped together, so you get one signal instead of twenty headlines.</span></li>
+    <li><b>A "will it matter" score</b><span>Each event gets the chance that it leads to unusual trading or volume for that stock, measured against the stock's own normal activity, plus a small, medium or large size band. Direction is an optional extra field you can ignore.</span></li>
+    <li><b>Minutes of lead time, shown</b><span>For each event we record when mainstream coverage arrived, so you can see how many minutes ahead the first source was.</span></li>
+  </ol>
 </div></section>
 
 <section id="preview"><div class="wrap">
   <h2>A first look</h2>
-  <p class="sub">Design previews. Tickers and stories are made up for illustration.</p>
+  <p class="sub">Design previews. Tickers, stories and numbers are made up for illustration.</p>
   <div class="phones" role="list">
-    <div class="phone" role="listitem" aria-label="Preview of the alert feed">
+    <div class="phone" role="listitem" aria-label="Preview of an event in the feed">
       <div class="screen">
         <div class="notch"></div>
-        <div class="bar">Alerts <span>Preview</span></div>
-        <div class="mini"><div class="r"><b class="t">ACME</b><span class="p pos">Long</span></div><p><b>Trial meets its main goal early</b></p><p class="s">Trial registry · 3 sources · 6 min ago</p></div>
-        <div class="mini"><div class="r"><b class="t">GLOBX</b><span class="p neg">Short</span></div><p><b>Files to sell new shares below market</b></p><p class="s">Company filing · 2 sources · 21 min ago</p></div>
-        <div class="mini"><div class="r"><b class="t">ZYNTH</b><span class="p pos">Long</span><span class="p neu">Cluster</span></div><p><b>Three small signals line up on one stock</b></p><p class="s">Hiring, permit, supplier note · 48 min ago</p></div>
-        <div class="mini blurred" aria-hidden="true"><div class="ph" style="width:40%"></div><div class="ph"></div><div class="ph" style="width:70%"></div></div>
-        <div class="foot">Research, not investment advice</div>
+        <div class="bar">Event <span>Preview</span></div>
+        <div class="r" style="display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap"><b class="t" style="font-size:15px">ACME</b><span class="p pos">Likely to matter</span><span class="p neu">Size: medium</span></div>
+        <p style="font-size:14px;font-weight:700;margin:0 0 8px">Trial registry posts results ahead of any press release</p>
+        <p style="margin:0 0 6px"><b>First seen.</b> 9:42:07 AM ET, trial registry</p>
+        <p style="margin:0 0 6px"><b>Grouped.</b> 4 stories, 3 sources</p>
+        <p style="margin:0 0 6px"><b>Mainstream coverage.</b> 10:19 AM ET</p>
+        <p style="margin:0 0 6px"><b>Lead time.</b> 37 minutes</p>
+        <div class="foot">Illustration only. Scores are estimates and can be wrong.</div>
       </div>
     </div>
-    <div class="phone" role="listitem" aria-label="Preview of an alert">
+    <div class="phone" role="listitem" aria-label="Preview of the public scoreboard">
       <div class="screen">
         <div class="notch"></div>
-        <div class="bar">ACME <span>Preview</span></div>
-        <div class="r" style="display:flex;gap:6px;margin-bottom:8px"><span class="p pos">Long</span><span class="p neu">Found before major outlets</span></div>
-        <p style="font-size:14px;font-weight:700;margin:0 0 8px">ACME's trial meets its main goal ahead of schedule</p>
-        <p style="margin:0 0 6px"><b>Why.</b> The trial registry updated its results before any press release, and the company is small enough that few people watch it.</p>
-        <p style="margin:0 0 6px"><b>What could go wrong.</b> The full data may be weaker, and the company may raise cash on the news.</p>
-        <p style="margin:0 0 6px"><b>How it spread.</b> Registry first, then a trade journal 40 minutes later.</p>
-        <div class="foot">Hold anything to ask Wiretap.<br>Research, not investment advice.</div>
+        <div class="bar">Scoreboard <span>Public</span></div>
+        <div class="mini"><div class="r"><b class="t">ACME</b><span class="p neu">Medium</span></div><p class="s">Scored Jan 20, 9:42 AM · outcome shown after</p><div class="ph" style="width:80%"></div></div>
+        <div class="mini"><div class="r"><b class="t">GLOBX</b><span class="p neu">Small</span></div><p class="s">Scored Jan 20, 11:05 AM · hits and misses kept</p><div class="ph" style="width:60%"></div></div>
+        <div class="mini"><div class="r"><b class="t">ZYNTH</b><span class="p neu">Large</span></div><p class="s">Scored Jan 21, 2:18 PM · timestamp locked</p><div class="ph" style="width:70%"></div></div>
+        <div class="foot">Every signal public and timestamped. Nothing deleted.</div>
       </div>
     </div>
-    <div class="phone" role="listitem" aria-label="Preview of Wiretap, the in-app AI">
-      <div class="screen">
+    <div class="phone" role="listitem" aria-label="Preview of the feed as data">
+      <div class="screen" style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;line-height:1.5">
         <div class="notch"></div>
-        <div class="bar">Wiretap <span>Preview</span></div>
-        <div class="mini" style="margin-left:24px;background:#f5f5f5"><p style="margin:0">Why is this a long and not a short?</p></div>
-        <div class="mini"><p style="margin:0">The trial hit its main goal, and similar results at small companies have usually been read as good news. The main risk is a share sale soon after, which has happened at this company before.</p></div>
-        <div class="mini" style="margin-left:24px;background:#f5f5f5"><p style="margin:0">What would change the call?</p></div>
-        <div class="mini blurred" aria-hidden="true"><div class="ph" style="width:80%"></div><div class="ph"></div></div>
-        <div class="foot">Wiretap explains alerts. It can be wrong.<br>Not investment advice.</div>
-      </div>
-    </div>
-    <div class="phone" role="listitem" aria-label="Preview of the public record">
-      <div class="screen">
-        <div class="notch"></div>
-        <div class="bar">Record <span>Public</span></div>
-        <div class="mini"><div class="r"><b class="t">ACME</b><span class="p pos">Long</span><span class="p neu">Open</span></div><p class="s">Sent Jan 14, 9:42 AM · price then shown</p><div class="ph" style="width:80%"></div></div>
-        <div class="mini"><div class="r"><b class="t">GLOBX</b><span class="p neg">Short</span><span class="p neu">Closed</span></div><p class="s">Sent Jan 13, 11:05 AM · result vs the market</p><div class="ph" style="width:60%"></div></div>
-        <div class="mini"><div class="r"><b class="t">ZYNTH</b><span class="p pos">Long</span><span class="p neu">Closed</span></div><p class="s">Sent Jan 12, 2:18 PM · wins and losses kept</p><div class="ph" style="width:70%"></div></div>
-        <div class="foot">Every alert, timestamped, nothing deleted. Hypothetical results. Real results would differ.</div>
+        <div class="bar" style="font-family:inherit">Feed <span>Planned</span></div>
+        <div class="mini" style="white-space:pre-wrap">{
+  "ticker": "ACME",
+  "first_seen": "09:42:07",
+  "stories": 4,
+  "matters": 0.71,
+  "size": "medium",
+  "direction": "up",
+  "lead_min": 37
+}</div>
+        <div class="foot">Planned format. Fields may change.</div>
       </div>
     </div>
   </div>
   <p class="cap">Swipe to see more. Designs may change before launch.</p>
 </div></section>
 
-<section id="why"><div class="wrap">
-  <h2>Why small stocks</h2>
-  <p class="sub">Large funds mostly can't trade companies this small, so news about them often gets less attention and takes longer to reach the price. Tripwire is built to find that news early and tell you plainly what it found.</p>
+<section id="funds"><div class="wrap">
+  <h2>Built for smaller funds</h2>
+  <p class="sub">Big news-data vendors are priced and tuned for big firms. Tripwire aims to give boutique funds and family offices:</p>
+  <div class="feat">
+    <div><b>Sources others skip</b><span>Niche, specialist and early sources, with the plan to grow to 1,000+ over 2027.</span></div>
+    <div><b>Lead time you can check</b><span>Exact first-seen times and a log that can't be edited, so lead time is a record, not a claim.</span></div>
+    <div><b>A price a small fund can afford</b><span>Pilot pricing is set with each fund. Ask us below.</span></div>
+    <div><b>Easy to plug in</b><span>A simple API or alert stream. Planned for the first pilots.</span></div>
+  </div>
 </div></section>
 
-<section id="features"><div class="wrap">
-  <h2>What Tripwire will do at launch</h2>
-  <p class="sub">Planned for mid-January 2027. Features may change before launch.</p>
-  <div class="feat">
-    <div><b>Read 1,000+ niche sources</b><span>Clinical trial updates, small-company filings, court records and other sources most news apps never check, around the clock.</span></div>
-    <div><b>Long or short alerts on small stocks</b><span>Each alert says which way Tripwire thinks a story may push the price, sent to your phone as soon as it's found.</span></div>
-    <div><b>The reason behind every alert</b><span>Why the story matters, what could go wrong, and how the story spread, with every source linked.</span></div>
-    <div><b>Cluster signals</b><span>Several small signals on the same stock, combined into one stronger alert when they line up.</span></div>
-    <div><b>Squeeze watch</b><span>Flags setups where a stock could be squeezed sharply up or down.</span></div>
-    <div><b>Wiretap, the in-app AI</b><span>Ask about any alert. Press and hold anything in the app to ask Wiretap why.</span></div>
-    <div><b>A public record</b><span>Every alert is timestamped and kept on a public record, wins and losses alike. Nothing is deleted.</span></div>
-    <div><b>A scoreboard against the market</b><span>Results compared with the overall market, plus a separate board for larger, easy-to-trade stocks.</span></div>
+<section id="pricing"><div class="wrap">
+  <h2>Plans</h2>
+  <p class="sub">Nothing is on sale yet.</p>
+  <div class="plans" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+    <div class="plan">
+      <div class="name">Public scoreboard <span class="soon">Jan 2027</span></div>
+      <div class="price">Free</div>
+      <ul>
+        <li>Every signal, public and timestamped</li>
+        <li>Hits and misses kept side by side</li>
+        <li>The open track record for the score</li>
+      </ul>
+      <div class="after"><a class="btn ghost" href="#early-access">Get launch updates</a></div>
+    </div>
+    <div class="plan hl">
+      <div class="name">Fund data feed <span class="soon">Pilots early 2027</span></div>
+      <div class="price"><small>Pilot pricing on request</small></div>
+      <ul>
+        <li>Real-time grouped events and scores</li>
+        <li>First-seen times and lead time for each event</li>
+        <li>Size band, plus optional direction</li>
+        <li>API or alert stream (planned)</li>
+      </ul>
+      <div class="after"><a class="btn solid" href="#pilot">Ask about a pilot</a></div>
+    </div>
   </div>
+  <p class="notice">Fund pricing will be set in a written agreement with each fund. Any paid plan will be billed in US dollars through Stripe, and you can cancel anytime. See <a href="refunds.html">refunds and cancellation</a>.</p>
+</div></section>
+
+<section id="early-access" class="join"><div class="wrap">
+  <h2 id="pilot">Ask about a pilot, or follow the launch</h2>
+  <p class="sub">Funds: tell us who you are and we'll reach out about a pilot. Everyone else: join the list and we'll email you when the public scoreboard opens in January.</p>
+  <form id="waitlist" class="wl" action="https://formsubmit.co/tripwirebynemotech@gmail.com" method="POST">
+    <label for="wl-email">Email</label>
+    <input id="wl-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required placeholder="you@example.com">
+    <label for="wl-name">Name <span class="opt">(optional)</span></label>
+    <input id="wl-name" name="name" type="text" autocomplete="name" placeholder="Your name">
+    <label for="wl-plan">I'm interested as <span class="opt">(optional)</span></label>
+    <select id="wl-plan" name="plan">
+      <option value="Fund or family office (pilot)">A fund or family office (pilot)</option>
+      <option value="Individual (scoreboard updates)">An individual (scoreboard updates)</option>
+      <option value="Other">Other</option>
+    </select>
+    <label for="wl-firm">Firm <span class="opt">(optional)</span></label>
+    <input id="wl-firm" name="firm" type="text" autocomplete="organization" placeholder="Fund or company name">
+    <input type="hidden" name="_subject" value="New Tripwire pilot or early-access signup">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" value="https://tripwirebynemo.com/?joined=1#early-access">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn solid" type="submit">Send</button>
+    <p class="fine">We'll only email you about Tripwire. Unsubscribe anytime. See our <a href="privacy.html">privacy policy</a>.</p>
+    <div id="wl-status" class="wl-status" role="status" aria-live="polite"></div>
+  </form>
 </div></section>
 
 <section id="promises"><div class="wrap">
   <h2>Our promises</h2>
   <ul class="steps">
-    <li><b>Every alert is public</b><span>Each one goes on the record with its time, so you can check the full history.</span></li>
-    <li><b>The same alert for everyone</b><span>No private or tailored calls. Everyone sees the same alert and the same reason.</span></li>
-    <li><b>A limited number of users per alert</b><span>We cap how many people get each alert.</span></li>
-    <li><b>Tripwire doesn't trade its alerts</b><span>We don't buy or sell based on the alerts we send you.</span></li>
-    <li><b>No promised returns</b><span>Alerts can be wrong. We show the losses next to the wins.</span></li>
+    <li><b>Every signal goes on the public record</b><span>With the time we first saw it, so anyone can check the history.</span></li>
+    <li><b>Timestamps can't be changed</b><span>Stories are written to a log that can't be edited afterward.</span></li>
+    <li><b>Misses stay next to hits</b><span>Nothing is deleted or hidden after the fact.</span></li>
+    <li><b>We don't trade our own signals</b><span>Nemo Tech doesn't buy or sell based on what the feed sends.</span></li>
+    <li><b>No promised returns</b><span>Scores are estimates and can be wrong. We never quote returns we haven't tested in the open.</span></li>
   </ul>
-</div></section>
-
-<section id="pricing"><div class="wrap">
-  <h2>Planned plans</h2>
-  <p class="sub">Not on sale yet; planned for mid-January 2027. Paid plans will be monthly subscriptions in US dollars, paid through Stripe Checkout, and you can cancel anytime. Prices aren't set yet; the ranges shown are estimates, and final prices come at launch.</p>
-  <div class="plans" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
-    <div class="plan">
-      <div class="name">Free <span class="soon">Jan 2027</span></div>
-      <div class="price">$0</div>
-      <ul>
-        <li>A few top alerts a day</li>
-        <li>Sent an hour after they're found</li>
-        <li>Short summary</li>
-        <li>Public record and scoreboard</li>
-      </ul>
-      <div class="after"><a class="btn ghost" href="#early-access" data-plan="Free">Join early access</a></div>
-    </div>
-    <div class="plan">
-      <div class="name">Basic <span class="soon">Jan 2027</span></div>
-      <div class="price"><small>Price coming soon</small></div>
-      <p class="note" style="margin:2px 0 0;padding:0">Expected $9 to $15 a month. Final price at launch.</p>
-      <ul>
-        <li>The strongest alerts</li>
-        <li>Sent 30 minutes after they're found</li>
-        <li>Up to 5 alerts a day</li>
-        <li>Short summary with the lead source</li>
-        <li>Public record and scoreboard</li>
-      </ul>
-      <div class="after"><a class="btn ghost" href="#early-access" data-plan="Basic">Join early access</a></div>
-    </div>
-    <div class="plan hl">
-      <div class="name">Pro <span class="soon">Jan 2027</span></div>
-      <div class="price"><small>Price coming soon</small></div>
-      <p class="note" style="margin:2px 0 0;padding:0">Expected $29 to $49 a month. Final price at launch.</p>
-      <ul>
-        <li>Alerts sent the moment they're found</li>
-        <li>Up to 40 alerts a day</li>
-        <li>The full reason, risks, how it spread and every source</li>
-        <li>Wiretap, the in-app AI</li>
-        <li>Watch up to 10 stocks, court cases or people</li>
-      </ul>
-      <div class="after"><a class="btn solid" href="#early-access" data-plan="Pro">Join early access</a></div>
-    </div>
-    <div class="plan">
-      <div class="name">Insider <span class="soon">Jan 2027</span></div>
-      <div class="price"><small>Price coming soon</small></div>
-      <p class="note" style="margin:2px 0 0;padding:0">Expected $69 to $99 a month. Final price at launch.</p>
-      <ul>
-        <li>Everything in Pro</li>
-        <li>No daily alert limit</li>
-        <li>Early stories, before major outlets have them</li>
-        <li>More alerts, including weaker early signals</li>
-        <li>Watch up to 50 stocks, court cases or people</li>
-      </ul>
-      <div class="after"><a class="btn ghost" href="#early-access" data-plan="Insider">Join early access</a></div>
-    </div>
-  </div>
-  <p class="notice">When plans go on sale, you'll be charged when you subscribe and then monthly on the same date, until you cancel. Prices in USD; taxes may apply. You must be 18 or older. Faster alerts do not mean better results. See <a href="refunds.html">refunds and cancellation</a>.</p>
 </div></section>
 
 <section id="faq"><div class="wrap faq">
   <h2>Questions</h2>
-  <details><summary>When can I use Tripwire?</summary><p>Tripwire is planned to launch on iPhone in mid-January 2027. Dates can change. Join the <a href="#early-access">early access list</a> and we'll send you an invite before it opens.</p></details>
-  <details><summary>Is this financial advice?</summary><p>No. Tripwire is research and information. It sends the same general, impersonal alerts to everyone, never tailored to you. A long or short alert is Tripwire's read of where a public story may push a price, not a recommendation that you buy, sell or hold anything. Make your own decisions and talk to a licensed professional before you invest.</p></details>
-  <details><summary>Will Tripwire trade for me or hold my money?</summary><p>No. Tripwire doesn't place trades for you, doesn't hold or manage money, and doesn't trade the alerts it sends.</p></details>
-  <details><summary>What is Wiretap?</summary><p>Wiretap is the AI inside the app. Ask it about any alert, or press and hold anything in the app, to get the reasoning behind a call in plain English. It can be wrong, and it isn't investment advice.</p></details>
-  <details><summary>Are the results on the record real?</summary><p>The alerts and their times are real. Results are hypothetical: no money is invested, and fees, spreads and slippage are left out or only estimated. Small stocks can be hard to buy or short at the prices shown. Real results would differ, and past results do not predict future results.</p></details>
-  <details><summary>How will I cancel?</summary><p>Anytime, from the "Manage or cancel your plan" link in your welcome email, or by emailing us. You keep access until the end of the period you paid for.</p></details>
+  <details><summary>Who is Tripwire for?</summary><p>Boutique funds and family offices first, who want earlier, cleaner signals from niche news without paying for a large vendor. The free public scoreboard is open to everyone.</p></details>
+  <details><summary>When does it start?</summary><p>The public scoreboard is planned for January 2027, and fund pilots for early 2027. Dates can change.</p></details>
+  <details><summary>What does the score mean?</summary><p>It's an estimate of the chance that a story leads to unusual trading or volume in that stock, compared with the stock's normal activity, plus a size band. It is not a price prediction, and it can be wrong.</p></details>
+  <details><summary>Is this financial advice?</summary><p>No. Tripwire is data and research about public stories, delivered the same way to every customer on a plan and never tailored to anyone's finances. Nothing it shows is a recommendation to buy, sell or hold anything.</p></details>
+  <details><summary>Will Tripwire trade for me or hold money?</summary><p>No. Tripwire doesn't place trades, doesn't hold or manage money, and Nemo Tech doesn't trade its own signals.</p></details>
   <details><summary>Who makes Tripwire?</summary><p>Tripwire is built by Point Nemo Technologies ("Nemo Tech").</p></details>
 </div></section>
 
 <section id="contact"><div class="wrap">
   <h2>Contact</h2>
-  <p class="sub">Questions, early access, billing or refunds: email us. We usually reply within 2 business days.</p>
+  <p class="sub">Pilots, questions, billing or refunds: email us. We usually reply within 2 business days.</p>
   <a class="btn solid" href="mailto:tripwirebynemotech@gmail.com">Email us</a>
   <p class="email-line">tripwirebynemotech@gmail.com</p>
 </div></section>
 </main>
 <footer><div class="wrap">
   <div class="cols">
-    <a href="index.html#pricing">Pricing</a>
+    <a href="index.html#pricing">Plans</a>
     <a href="terms.html">Terms of Service</a>
     <a href="privacy.html">Privacy Policy</a>
     <a href="refunds.html">Refunds and cancellation</a>
     <a href="disclaimer.html">Disclaimer</a>
     <a href="mailto:tripwirebynemotech@gmail.com">tripwirebynemotech@gmail.com</a>
   </div>
-  <p><strong>Not financial advice.</strong> Tripwire is an information service. It is not a broker, dealer or investment adviser, it does not manage money or place trades, and nothing it shows is a recommendation to buy, sell or hold any security. Tripwire is in development and not yet available; features and prices may change before launch. Results on the record are hypothetical. Past results, real or hypothetical, do not predict future results.</p>
+  <p><strong>Not financial advice.</strong> Tripwire is an information service. It is not a broker, dealer or investment adviser, it does not manage money or place trades, and nothing it shows is a recommendation to buy, sell or hold any security. Tripwire is in development and not yet available; features, dates and prices may change. Scores are estimates and can be wrong. Past results, real or hypothetical, do not predict future results.</p>
   <p>&copy; 2026 Point Nemo Technologies. Tripwire is a product of Point Nemo Technologies ("Nemo Tech").</p>
 </div></footer>
 <script>
@@ -237,14 +204,14 @@
   document.querySelectorAll('a[data-plan]').forEach(function(a){
     a.addEventListener('click',function(){ var s=document.getElementById('wl-plan'); if(s) s.value=a.getAttribute('data-plan'); });
   });
-  if(/[?&]joined=1/.test(location.search)) show('ok',"You're on the list. We'll email you before launch.");
+  if(/[?&]joined=1/.test(location.search)) show('ok',"Thanks, we got it. We'll be in touch.");
   function show(kind,msg,mailto){
     st.className='wl-status '+kind; st.textContent=msg;
     if(mailto){ var a=document.createElement('a'); a.className='btn ghost'; a.href=mailto; a.textContent='Open the email'; st.appendChild(document.createElement('br')); st.appendChild(a); }
   }
   function mailtoLink(){
-    var b='Please add me to the Tripwire early access list.\n\nEmail: '+f.email.value+'\nName: '+f.name.value+'\nPlan: '+f.plan.value;
-    return 'mailto:'+MAIL+'?subject='+encodeURIComponent('Tripwire early access')+'&body='+encodeURIComponent(b);
+    var b='Please add me to the Tripwire pilot or early access list.\n\nEmail: '+f.email.value+'\nName: '+f.name.value+'\nInterested as: '+f.plan.value+'\nFirm: '+f.firm.value;
+    return 'mailto:'+MAIL+'?subject='+encodeURIComponent('Tripwire pilot or early access')+'&body='+encodeURIComponent(b);
   }
   var done=false;
   function fallback(){
@@ -261,11 +228,11 @@
     var ctl=window.AbortController?new AbortController():null;
     var timer=setTimeout(function(){ if(ctl) ctl.abort(); fallback(); },8000);
     fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',signal:ctl?ctl.signal:undefined,headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({email:f.email.value,name:f.name.value,plan:f.plan.value,_subject:'New Tripwire early-access signup',_template:'table',_captcha:'false'})})
+      body:JSON.stringify({email:f.email.value,name:f.name.value,plan:f.plan.value,firm:f.firm.value,_subject:'New Tripwire pilot or early-access signup',_template:'table',_captcha:'false'})})
     .then(function(r){return r.json();})
     .then(function(d){
       if(done) return;
-      if(d && (d.success===true||d.success==='true')){ clearTimeout(timer); done=true; btn.disabled=false; f.reset(); show('ok',"You're on the list. We'll email you before launch."); }
+      if(d && (d.success===true||d.success==='true')){ clearTimeout(timer); done=true; btn.disabled=false; f.reset(); show('ok',"Thanks, we got it. We'll be in touch."); }
       else throw new Error('not ok');
     })
     .catch(function(){ clearTimeout(timer); fallback(); });
