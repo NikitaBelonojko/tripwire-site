@@ -1,0 +1,29 @@
+# Tripwire by Nemo Tech
+
+> Tripwire is a data product with two feeds, for funds, VCs, angels and family offices. It reads niche sources that larger data vendors tend to skip, groups every story about the same event into one signal, and stamps the exact time it first saw it. Data and research only, not investment advice.
+
+Status: in development. The free public scoreboard launches in January 2027; paid pilots start in early 2027.
+
+## Feeds
+- Public markets feed: small and mid-cap stocks, not the S&P 500 giants. Each event gets a score for the chance it leads to unusual trading or volume for that stock, plus a size band.
+- Private companies feed (in development): news and momentum signals on late-stage private companies whose shares trade on the secondary market, mostly software and tech: new rounds, tender offers, hiring jumps, launches, leadership moves and IPO prep. Signals only; Tripwire does not match buyers and sellers or handle shares.
+
+## How it works
+- Sources: trial registries, small-company filings, SEC Form D raise filings, court records, trade press, company blogs and career pages. Only sources whose terms allow it.
+- Grouping: duplicates and follow-ups about the same event become one signal.
+- Lead time: for each event, Tripwire records when mainstream coverage arrived, so the minutes of lead are a record, not a claim.
+- Public record: every signal goes on the public scoreboard with its first-seen time. Timestamps can't be changed and misses stay next to hits.
+
+## Plans
+- Public scoreboard: free, from January 2027.
+- Fund Feed: $750 per month per firm, both feeds, no per-seat fees. Not on sale until the January 2027 launch.
+
+## Rules
+- Not financial advice. Tripwire does not tell anyone to buy, sell or invest, does not arrange deals, takes no money from the companies it covers, does not trade on its own signals and never promises returns.
+
+## Links
+- [Home and pilot requests](https://tripwirebynemo.com/#pilot)
+- [Disclaimer](https://tripwirebynemo.com/disclaimer.html)
+- [Terms](https://tripwirebynemo.com/terms.html)
+- [Privacy](https://tripwirebynemo.com/privacy.html)
+- [Refunds and cancellation](https://tripwirebynemo.com/refunds.html)
