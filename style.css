@@ -31,7 +31,7 @@ nav.links a:hover{ color:var(--ink); }
 
 .hero{ padding:64px 0 32px; }
 .eyebrow{ display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:500; color:var(--mute); }
-.dot{ width:8px; height:8px; border-radius:50%; background:var(--mute); }
+.dot{ width:8px; height:8px; border-radius:50%; background:var(--red); }
 h1{ font-size:clamp(36px,9vw,56px); font-weight:600; line-height:1.04; letter-spacing:-.03em; margin:16px 0; text-wrap:balance; }
 .lede{ font-size:18px; line-height:1.6; color:var(--mute); margin:0 0 24px; max-width:34em; }
 .btns{ display:flex; flex-wrap:wrap; gap:12px; }
@@ -40,7 +40,7 @@ h1{ font-size:clamp(36px,9vw,56px); font-weight:600; line-height:1.04; letter-sp
 .btn.solid:hover{ opacity:.86; }
 .btn.ghost:hover{ background:var(--fill); }
 .btn.solid{ background:var(--ink); color:var(--bg); }
-/* signature red is only for the early access button, so nothing else competes with it */
+/* signature red is for the early access button and the small dot at the top, nothing else */
 .btn.cta{ background:var(--cta); border-color:var(--cta); color:#fff; font-weight:600; }
 .btn.cta:focus-visible{ outline-color:var(--cta); border-radius:10px; }
 .btn.cta:active{ box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--cta); }
