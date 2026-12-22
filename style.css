@@ -1,12 +1,12 @@
 :root{
   --bg:#fff; --ink:#0a0a0a; --mute:#6b6b6b; --hair:#ebebeb; --fill:#f5f5f5;
-  --red:#c81e24; --green:#007a44; --acc:#0a0a0a;
+  --red:#c81e24; --green:#007a44; --acc:#0a0a0a; --cta:#c81e24;
   --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
   --ease:cubic-bezier(.22,1,.36,1);
   color-scheme:light dark;
 }
 @media (prefers-color-scheme:dark){
-  :root{ --bg:#000; --ink:#f5f5f5; --mute:#909090; --hair:#1f1f1f; --fill:#111; --red:#ff4d52; --green:#21d07a; --acc:#f5f5f5; }
+  :root{ --bg:#000; --ink:#f5f5f5; --mute:#909090; --hair:#1f1f1f; --fill:#111; --red:#ff4d52; --green:#21d07a; --acc:#f5f5f5; --cta:#e0262c; }
   .logo{ filter:invert(1); }
 }
 *{ box-sizing:border-box; }
@@ -31,15 +31,21 @@ nav.links a:hover{ color:var(--ink); }
 
 .hero{ padding:64px 0 32px; }
 .eyebrow{ display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:500; color:var(--mute); }
-.dot{ width:8px; height:8px; border-radius:50%; background:var(--red); }
+.dot{ width:8px; height:8px; border-radius:50%; background:var(--mute); }
 h1{ font-size:clamp(36px,9vw,56px); font-weight:600; line-height:1.04; letter-spacing:-.03em; margin:16px 0; text-wrap:balance; }
 .lede{ font-size:18px; line-height:1.6; color:var(--mute); margin:0 0 24px; max-width:34em; }
 .btns{ display:flex; flex-wrap:wrap; gap:12px; }
-.btn{ display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; border-radius:10px; font-weight:500; text-decoration:none; border:1px solid var(--ink); transition:background-color 150ms var(--ease),border-color 150ms var(--ease),opacity 150ms var(--ease),transform 120ms var(--ease); }
+.btn{ display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; border-radius:10px; font-weight:500; text-decoration:none; border:1px solid var(--ink); transition:background-color 150ms var(--ease),border-color 150ms var(--ease),box-shadow 150ms var(--ease),opacity 150ms var(--ease),transform 120ms var(--ease); }
 .btn:active{ transform:scale(.98); }
 .btn.solid:hover{ opacity:.86; }
 .btn.ghost:hover{ background:var(--fill); }
 .btn.solid{ background:var(--ink); color:var(--bg); }
+/* signature red is only for the early access button, so nothing else competes with it */
+.btn.cta{ background:var(--cta); border-color:var(--cta); color:#fff; font-weight:600; }
+.btn.cta:focus-visible{ outline-color:var(--cta); border-radius:10px; }
+.btn.cta:active{ box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--cta); }
+@media (hover:hover){ .btn.cta:hover{ opacity:1; box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--cta); } }
+@media (prefers-reduced-motion:reduce){ .btn{ transition:none; } .btn:active{ transform:none; } }
 .btn.ghost{ background:transparent; color:var(--ink); border-color:var(--hair); }
 
 .notice{ margin:32px 0 0; padding:16px; border-radius:12px; background:var(--fill); font-size:14px; color:var(--mute); }
@@ -65,7 +71,7 @@ h3{ font-size:17px; font-weight:600; margin:24px 0 8px; }
 .steps{ display:grid; gap:0; counter-reset:s; padding:0; margin:0; list-style:none; }
 .steps li{ position:relative; padding:16px 0 16px 48px; border-top:1px solid var(--hair); }
 .steps li:last-child{ border-bottom:1px solid var(--hair); }
-.steps li::before{ counter-increment:s; content:counter(s,decimal-leading-zero); position:absolute; left:0; top:18px; font-family:var(--mono); font-size:13px; color:var(--red); font-variant-numeric:tabular-nums; }
+.steps li::before{ counter-increment:s; content:counter(s,decimal-leading-zero); position:absolute; left:0; top:18px; font-family:var(--mono); font-size:13px; color:var(--mute); font-variant-numeric:tabular-nums; }
 .steps b{ display:block; font-weight:600; }
 .steps span{ color:var(--mute); font-size:15px; }
 
