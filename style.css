@@ -52,7 +52,7 @@ h1{ font-size:clamp(36px,9vw,56px); font-weight:600; line-height:1.04; letter-sp
 .notice strong{ color:var(--ink); }
 
 section{ padding:48px 0; border-top:1px solid var(--hair); }
-h2{ font-size:28px; font-weight:600; line-height:1.15; letter-spacing:-.02em; margin:0 0 8px; }
+h2{ text-wrap:balance; font-size:28px; font-weight:600; line-height:1.15; letter-spacing:-.02em; margin:0 0 8px; }
 h3{ font-size:17px; font-weight:600; margin:24px 0 8px; }
 .sub{ color:var(--mute); margin:0 0 24px; max-width:36em; }
 
@@ -83,7 +83,8 @@ h3{ font-size:17px; font-weight:600; margin:24px 0 8px; }
 .price{ font-size:36px; font-weight:600; letter-spacing:-.02em; margin:8px 0 4px; font-variant-numeric:tabular-nums; }
 .price small{ font-size:15px; font-weight:400; color:var(--mute); letter-spacing:0; }
 .plan ul{ padding:0; margin:16px 0 0; list-style:none; font-size:15px; }
-.plan li{ padding:8px 0; border-top:1px solid var(--hair); }
+.plan li{ position:relative; padding:8px 0 8px 18px; border-top:1px solid var(--hair); }
+.plan li::before{ content:""; position:absolute; left:2px; top:17px; width:5px; height:5px; border-radius:50%; background:var(--mute); }
 .plan .note{ font-size:13px; color:var(--mute); margin-top:auto; padding-top:16px; }
 .badge{ font-size:12px; font-weight:500; padding:4px 8px; border-radius:6px; background:var(--ink); color:var(--bg); }
 
@@ -92,7 +93,7 @@ h3{ font-size:17px; font-weight:600; margin:24px 0 8px; }
 .faq summary{ font-weight:500; cursor:pointer; list-style:none; padding:14px 28px 14px 0; position:relative; }
 .faq summary::-webkit-details-marker{ display:none; }
 .faq summary::after{ content:"+"; position:absolute; right:0; top:14px; color:var(--mute); font-family:var(--mono); }
-.faq details[open] summary::after{ content:"–"; }
+.faq details[open]:not(.closing) summary::after{ content:"–"; }
 .faq p{ color:var(--mute); margin:0; padding-bottom:14px; }
 
 /* legal pages */
@@ -140,6 +141,9 @@ footer{ padding-bottom:max(44px,env(safe-area-inset-bottom)); }
 .screen .pos{ background:#e3f4ec; color:#00663a; } .screen .neg{ background:#fbe5e6; color:#b0141a; } .screen .neu{ background:#f1f1f1; color:#606060; }
 .mini p{ margin:6px 0 0; line-height:1.35; }
 .mini .s{ color:#707070; font-size:10px; }
+.mini.tl{ margin-top:10px; padding:7px 12px; }
+.mini.tl p{ margin:0; padding:2px 0; }
+.mini.tl b{ display:inline-block; width:42px; font-weight:600; font-variant-numeric:tabular-nums; }
 .ph{ height:8px; border-radius:4px; background:#efefef; margin-top:6px; }
 .blurred{ filter:blur(3px); opacity:.7; }
 .screen .foot{ position:absolute; left:12px; right:12px; bottom:12px; font-size:9.5px; color:#707070; text-align:center; }
@@ -182,3 +186,26 @@ html,body{ overflow-x:clip; }
 .wl-status.ok{ color:var(--green); font-weight:500; }
 .wl-status.err{ color:var(--ink); }
 .wl-status .btn{ margin-top:12px; width:100%; }
+
+/* wide screens: headings on the left, content on the right, a preview beside the headline */
+.hero-pic{ display:none; }
+@media (min-width:960px){
+  .wrap{ max-width:1120px; padding:0 32px; }
+  header.top .wrap,footer .wrap{ padding-left:32px; padding-right:32px; }
+  .hero{ display:grid; grid-template-columns:minmax(0,1fr) 280px; column-gap:72px; align-items:center; padding:72px 0 64px; }
+  h1{ font-size:60px; }
+  .hero-pic{ display:block; }
+  .hero-pic .phone{ width:280px; }
+  .hero-cap{ margin:16px 0 0; text-align:center; font-size:13px; color:var(--mute); }
+  .phone.in-hero{ display:none; }
+  .phones{ justify-content:flex-start; gap:32px; padding:0 0 16px; }
+  section{ padding:72px 0; }
+  section > .wrap{ display:grid; grid-template-columns:300px minmax(0,1fr); grid-template-rows:auto 1fr; column-gap:72px; }
+  section > .wrap > *{ grid-column:2; }
+  section > .wrap > h2,section > .wrap > .sub{ grid-column:1; }
+  section > .wrap > .sub{ grid-row:2; margin:8px 0 0; }
+  section > .wrap > h2 ~ :not(.sub):not(.notice):not(.cap){ grid-row:1 / span 2; }
+  .wrap.doc{ padding-top:56px; padding-bottom:56px; }
+  .wrap.doc > *{ max-width:720px; }
+  footer p{ max-width:80ch; }
+}
