@@ -12,7 +12,7 @@ Status: in development. The free public scoreboard and paid access are planned f
 - Sources: public sources such as SEC filings, SEC lawsuit announcements, federal agency notices and the ClinicalTrials.gov trial registry, alongside news searches. Planned: Form D filings, trade press, company blogs and career pages. Each niche source's terms are checked before it is added.
 - Grouping: duplicates and follow-ups about the same event become one signal.
 - Lead time: Tripwire records when it first saw a story and how many minutes later a major outlet had it.
-- Public record (planned): recent alerts on a public page, 30 to 60 minutes after the feed, with the time each story was first seen, and a log where a later change shows up in a check. The track record page will count misses as well as hits. Results are hypothetical.
+- Public record (planned): recent alerts on a public page, 24 hours after they fire, with the time each story was first seen, and a log where a later change shows up in a check. The track record page will count misses as well as hits. Results are hypothetical.
 
 ## Plans
 - Public scoreboard: free, planned for January 2027.
